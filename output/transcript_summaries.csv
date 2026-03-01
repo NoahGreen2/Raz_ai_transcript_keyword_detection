@@ -1,0 +1,6 @@
+transcript_id,company_name,call_date,headline,total_components,total_words,ai_containing_components,ai_in_prepared_remarks,ai_in_qa,unique_ai_keywords_found,ai_keywords_list,ai_word_count,ai_word_proportion,has_ai_content
+1888231,"AngioDynamics, Inc.",2020-01-07,"AngioDynamics, Inc., Q2 2020 Earnings Call, Jan 07, 2020",50,6582,0,0,0,0,,0,0.0,0
+1888342,Electrovaya Inc.,2020-01-07,"Electrovaya Inc., 2019 Earnings Call, Jan 07, 2020",16,3191,0,0,0,0,,0,0.0,0
+1888357,"Warner Bros. Discovery, Inc.",2020-01-08,"Discovery, Inc. Presents at Citi 2020 Global TMT West Conference, Jan-08-2020 08:45 AM",61,6059,0,0,0,0,,0,0.0,0
+1888382,American Tower Corporation,2020-01-07,"American Tower Corporation (REIT) Presents at Citi 2020 Global TMT West Conference, Jan-07-2020 09:30 AM",36,7368,1,0,1,1,algorithm,893,0.1212,1
+1888431,"Salesforce, Inc.",2020-01-08,"salesforce.com, inc. Presents at CES 2020, Jan-07-2020 04:05 PM",46,7641,4,0,4,2,artificial intelligence; digital transformation,944,0.1235,1
